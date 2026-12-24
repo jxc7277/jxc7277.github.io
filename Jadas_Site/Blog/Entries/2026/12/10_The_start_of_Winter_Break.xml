@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<content collectionGUID="124D7B2B-C405-413C-8E8E-6DA2F7EB5E25">
+  <lastEdited clientType="local-build-20261224" date="2026-12-24 15:50:34 -0600"/>
+  <textBox id="generic-header-attribute" dynamic="no" visible="yes">
+    <richText>My Blog</richText>
+  </textBox>
+  <textBox id="generic-body-attributes" dynamic="no" visible="yes">
+    <richText>This week marks the official end of the Fall 2026 semester. I think this was a good semester and I can&#x2019;t wait for the next one to begin. This entry is primarily going to be about my plans for the break and also a bit about what I want to receive or do for Christmas since that&#x2019;s what I can talk more about. Over the break I plan to do a lot of the usual Christmas things like curling up under a warm blanket to not be cold as I sleep or watch the television. I also plan on watching Christmas movies as seen by this image where I&#x2019;m checking my Home Alone DVD for cleanliness before inserting into my iMac. Since my family is religious, we will be partaking in a lot of the usual religious things as well. The following paragraph will discuss that and the last paragraph will be about what I personally want to do or receive on Christmas.&#xD;&#xD;Near Christmas day we&#x2019;ll go on a pilgrimage with the rosary group to the Blessed Stanley Rother Shrine in Oklahoma City as we&#x2019;ve been doing since 2023. Tomorrow we will be attending the mass at First Sagrada Familia Lutheran Church for the holy day of Our Lady of Guadalupe, one of the many Marian apparitions and the patron of all the Mexicans. I don&#x2019;t mind going to church with my family and I actually really do like it because it&#x2019;s nice to just go somewhere peaceful and spend genuine time together that nothing else can replicate quite the same.&#xD;&#xD;All I want for Christmas Eve and Christmas Day is to spend time with my family. I don&#x2019;t really have the desire for any significant Christmas gifts since I already have so much. I think the only present I got this year is technically the copy of L.A. Noire that a friend from a CSE class got for me but technically it&#x2019;s not a Christmas gift since I&#x2019;ll be waiting until next semester for it. If I did want something then I guess I would ask for an Apple Pencil I can use for note taking on my iPad since my last pencil wasn&#x2019;t an official one and it started to not write properly a few months ago. &#xD;&#xD;This is all I had to share for today. I might come back tomorrow with an entry about what the worship service was like but I will definitely see you all soon. Good night everyone and have a safe and wonderful break!&#xD;&#xD;Sincerely, &#xD;&lt;i&gt;Jada Castaneda&lt;/i&gt;</richText>
+  </textBox>
+  <image id="generic-picture-attributes" dynamic="no" visible="yes" src="10_The_start_of_Winter_Break_files/shapeimage_1.png" left="0px" top="0px" width="289px" height="217px"/>
+  <textBox id="generic-datefield-attributes" dynamic="no" visible="yes">
+    <richText>Thursday, December 10, 2026</richText>
+  </textBox>
+  <textBox id="generic-title-attributes" dynamic="no" visible="yes">
+    <richText>The start of Winter Break</richText>
+  </textBox>
+</content>

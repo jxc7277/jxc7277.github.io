@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<rss xmlns:iweb="http://www.apple.com/iweb" version="2.0">
+  <channel>
+    <title>Blog</title>
+    <link>https://jxc7277.github.io/Jadas_Site/Blog</link>
+    <description>Name: Jada Castaneda
+School: University of Texas at Arlington
+Favorite Subjects: Professional and Technical Communication &amp; Introduction to Computer Science and Engineering
+Interests: Video games and vlogging
+Location: Dallas
+Texas, USA</description>
+    <item>
+      <title>Our Lady of Guadalupe @ Good Shepherd</title>
+      <link>https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/12/12_Entry_1.html</link>
+      <guid isPermaLink="false">d2d2db96-24df-4555-b56f-0b92c39520ed</guid>
+      <pubDate>Sat, 12 Dec 2026 16:13:37 -0600</pubDate>
+      <iweb:comment enabled="0" count="0" link="https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/12/12_Entry_1.html#comment_layer"></iweb:comment>
+    </item>
+    <item>
+      <title>Our Lady of Guadalupe @ First Sagrada Familia</title>
+      <link>https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/12/12_Our_Lady_of_Guadalupe_celebrations.html</link>
+      <guid isPermaLink="false">ab3bb50f-ddbe-4880-a72e-4ceb315b7dc8</guid>
+      <pubDate>Sat, 12 Dec 2026 15:47:01 -0600</pubDate>
+      <iweb:comment enabled="0" count="0" link="https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/12/12_Our_Lady_of_Guadalupe_celebrations.html#comment_layer"></iweb:comment>
+    </item>
+    <item>
+      <title>The start of Winter Break</title>
+      <link>https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/12/10_The_start_of_Winter_Break.html</link>
+      <guid isPermaLink="false">88ea7fe3-1261-4d8f-9d3f-d74f6b310e07</guid>
+      <pubDate>Thu, 10 Dec 2026 22:02:12 -0600</pubDate>
+      <iweb:comment enabled="0" count="0" link="https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/12/10_The_start_of_Winter_Break.html#comment_layer"></iweb:comment>
+    </item>
+    <item>
+      <title>What I&#x2019;m thankful for this Thanksgiving</title>
+      <link>https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/11/24_What_Im_thankful_for_this_Thanksgiving.html</link>
+      <guid isPermaLink="false">7750dc97-eda7-49f6-9c80-274f1c2dafaf</guid>
+      <pubDate>Tue, 24 Nov 2026 23:06:12 -0600</pubDate>
+      <iweb:comment enabled="0" count="0" link="https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/11/24_What_Im_thankful_for_this_Thanksgiving.html#comment_layer"></iweb:comment>
+    </item>
+    <item>
+      <title>My first entry here (NEW!!! Website Design)</title>
+      <link>https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/11/21_Entry_1.html</link>
+      <guid isPermaLink="false">d4cbe2eb-f244-4b59-b721-443a2711b4c8</guid>
+      <pubDate>Sat, 21 Nov 2026 17:30:53 -0600</pubDate>
+      <iweb:comment enabled="0" count="0" link="https://jxc7277.github.io/Jadas_Site/Blog/Entries/2026/11/21_Entry_1.html#comment_layer"></iweb:comment>
+    </item>
+    <iweb:dateFormat>EEEE, MMMM d, yyyy</iweb:dateFormat>
+    <iweb:baseURL>https://jxc7277.github.io/Jadas_Site/Blog</iweb:baseURL>
+    <iweb:maximumSummaryItems>5</iweb:maximumSummaryItems>
+  </channel>
+</rss>
